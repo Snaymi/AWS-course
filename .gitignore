@@ -1,0 +1,23 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Editores
+.vscode/
+.idea/
+
+# Credenciais e chaves
+*.pem
+*.ppk
+*.key
+.env
+.env.*
+.aws/
+
+# Arquivos temporários
+*.log
+*.tmp
+*.bak
+
+# Capturas temporárias
+images/raw/
